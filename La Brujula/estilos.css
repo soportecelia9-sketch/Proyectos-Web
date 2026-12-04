@@ -1,0 +1,112 @@
+/* Estilos generales de la página */
+body {
+    margin: 0px;
+    background-color: #e8efe9;
+    color: #222222;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Contenedor de ancho flexible: ocupa el 90% de la ventana,
+   como máximo 780px, y queda centrado */
+.contenedor {
+    width: 90%;
+    max-width: 780px;
+    margin: 0px auto;
+}
+
+/* Cabecera */
+header {
+    text-align: center;
+    border-bottom: 4px solid #1f4e5f;
+}
+
+h1 {
+    margin: 0px;
+    color: #1f4e5f;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 48px;
+}
+
+.fecha, .lema {
+    margin: 0px;
+    color: #5a6b66;
+    font-size: 14px;
+}
+
+/* Menú con los enlaces internos */
+nav a {
+    color: #1f4e5f;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #c0392b;
+}
+
+/* Títulos */
+h2 {
+    color: #1f4e5f;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 26px;
+}
+
+h3 {
+    margin: 5px 0px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 23px;
+}
+
+/* Cada noticia es una caja blanca separada de la siguiente */
+.noticia {
+    background-color: #ffffff;
+    border-left: 6px solid #f2c14e;
+    padding: 15px 20px;
+    margin-bottom: 30px;
+}
+
+.categoria {
+    margin: 0px;
+    color: #c0392b;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.datos {
+    margin: 0px 0px 15px 0px;
+    color: #5a6b66;
+    font-size: 14px;
+}
+
+.noticia a {
+    color: #c0392b;
+}
+
+/* La imagen nunca es más ancha que la caja de la noticia */
+figure {
+    margin: 0px 0px 15px 0px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+figcaption {
+    color: #5a6b66;
+    font-size: 13px;
+}
+
+.volver {
+    text-align: right;
+}
+
+/* Pie de página */
+footer {
+    border-top: 2px solid #1f4e5f;
+    color: #5a6b66;
+    font-size: 13px;
+    text-align: center;
+}
