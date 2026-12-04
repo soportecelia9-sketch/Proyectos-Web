@@ -19,7 +19,7 @@ Periódico digital ficticio de Villaclara hecho con HTML5 y CSS3 para el Reto 1 
 
 - HTML semántico (header, nav, main, article y footer)
 - Hoja de estilos externa
-- Diseño de una columna con ancho flexible
+- Diseño de una sola columna que se adapta al ancho de la ventana
 - Navegación interna con anclas y enlace externo
 - Imágenes con texto alternativo y su procedencia
 
