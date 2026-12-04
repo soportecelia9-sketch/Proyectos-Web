@@ -8,8 +8,8 @@ body {
     line-height: 1.6;
 }
 
-/* Contenedor de ancho flexible: ocupa el 90% de la ventana,
-   como máximo 780px, y queda centrado */
+/* Caja que contiene toda la página: ocupa el 90% de la ventana,
+   como máximo 780px, y queda centrada */
 .contenedor {
     width: 90%;
     max-width: 780px;
